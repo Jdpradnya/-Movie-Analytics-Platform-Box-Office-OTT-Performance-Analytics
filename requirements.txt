@@ -1,0 +1,8 @@
+pyspark
+pandas
+snowflake-connector-python
+snowflake-snowpark-python
+streamlit
+plotly
+python-dotenv
+apache-airflow
